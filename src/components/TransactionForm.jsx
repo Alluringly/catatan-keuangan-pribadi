@@ -36,15 +36,25 @@ export default function TransactionForm({ onAddTransaction }) {
       return;
     }
 
+<<<<<<< HEAD
     onAddTransaction({
+=======
+    const newTransaction = {
+>>>>>>> origin/fitur/filter-dan-hapus
       id: Date.now(),
       title: trimmedTitle,
       amount: numericAmount,
       type,
       category,
       date: date || getTodayDate(),
+<<<<<<< HEAD
     });
 
+=======
+    };
+
+    onAddTransaction(newTransaction);
+>>>>>>> origin/fitur/filter-dan-hapus
     setTitle("");
     setAmount("");
     setError("");
@@ -53,6 +63,10 @@ export default function TransactionForm({ onAddTransaction }) {
   return (
     <form className="card form-grid" onSubmit={handleSubmit}>
       <h2>Tambah Transaksi</h2>
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/fitur/filter-dan-hapus
       {error && <p className="error-text">{error}</p>}
 
       <label>
