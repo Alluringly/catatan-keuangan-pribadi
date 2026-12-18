@@ -54,7 +54,6 @@ export default function TransactionForm({ onAddTransaction }) {
   return (
     <form className="card form-grid" onSubmit={handleSubmit}>
       <h2>Tambah Transaksi</h2>
-
       {error && <p className="error-text">{error}</p>}
 
       <label>
